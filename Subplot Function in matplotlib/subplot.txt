@@ -1,0 +1,6 @@
+subplot ?
+line chart (sales data)
+bar chart (expenses data)
+ to ye compare  kr skte hai 
+
+ 

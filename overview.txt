@@ -1,0 +1,8 @@
+'''
+ptl.plot(x, y)
+color= 'color name or hex code' 
+linestyle= 'dashed, dotted, solid, dashdot'
+linewidth= value
+marker= 'o, s, ^, etc.'
+label='label name'
+'''
